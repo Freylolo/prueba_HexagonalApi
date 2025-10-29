@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build outputs
+bin/
+obj/
+
+# Dependencias
+packages/
+node_modules/
+
+# Archivos temporales
+*.log
+*.tmp
+*.cache
