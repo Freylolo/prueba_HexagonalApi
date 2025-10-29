@@ -12,6 +12,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\PruebaHexagonal.Api.Application\PruebaHexagonal.Api.Application.csproj" />
+    <ProjectReference Include="..\PruebaHexagonal.Api.Infraestructure\PruebaHexagonal.Api.Infraestructure.csproj" />
   </ItemGroup>
 
 </Project>
