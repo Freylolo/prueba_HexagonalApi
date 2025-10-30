@@ -9,9 +9,9 @@ namespace PruebaHexagonal.Api.Application
     {
         public static IServiceCollection AddApplicationServices(this IServiceCollection services)
         {
-           // services.AddScoped<IAlmacenService, AlmacenService>();
+            services.AddScoped<IAlmacenService, AlmacenService>();
             services.AddScoped<IArticuloAlmacenService, ArticuloAlmacenService>();
-         //   services.AddScoped<IArticuloService, ArticuloService>();
+            services.AddScoped<IArticuloService, ArticuloService>();
             return services;
         }
     }

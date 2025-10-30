@@ -1,5 +1,6 @@
 using PruebaHexagonal.Api.Application;
 using PruebaHexagonal.Api.Infraestructure;
+using PruebaHexagonal.WebApi.Middleware;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -15,11 +16,13 @@ builder.Services.AddSwaggerGen();
 
 var app = builder.Build();
 
+app.UseErrorHandlerMiddleware();
+
 // Configure the HTTP request pipeline.
 //if (app.Environment.IsDevelopment())
 //{
-  //  app.UseSwagger();
- //   app.UseSwaggerUI();
+//  app.UseSwagger();
+//   app.UseSwaggerUI();
 //}
 
 app.UseSwagger();
